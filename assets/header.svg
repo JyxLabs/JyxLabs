@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Jatnika Tyaga Dharmawan - Data Analytics and Business Intelligence">
+  <!-- Container -->
+  <rect x="1" y="1" width="1198" height="258" rx="14" fill="#0D1526" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Subtle Horizontal Axis Lines (Right Visual Area) -->
+  <g stroke="#1E293B" stroke-width="1">
+    <line x1="780" y1="68" x2="1130" y2="68"/>
+    <line x1="780" y1="114" x2="1130" y2="114"/>
+    <line x1="780" y1="160" x2="1130" y2="160"/>
+    <line x1="780" y1="206" x2="1130" y2="206"/>
+  </g>
+
+  <!-- Data Bars Motif -->
+  <g>
+    <rect x="802" y="156" width="32" height="50" rx="4" fill="#1E293B"/>
+    <rect x="854" y="132" width="32" height="74" rx="4" fill="#1E293B"/>
+    <rect x="906" y="144" width="32" height="62" rx="4" fill="#1E293B"/>
+    <rect x="958" y="108" width="32" height="98" rx="4" fill="#253449"/>
+    <rect x="1010" y="92" width="32" height="114" rx="4" fill="#253449"/>
+    <rect x="1062" y="64" width="32" height="142" rx="4" fill="#0EA5E9" fill-opacity="0.32" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+
+  <!-- Trend Line Overlay -->
+  <polyline
+    points="818,148 870,124 922,134 974,98 1026,84 1078,56"
+    fill="none"
+    stroke="#38BDF8"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g fill="#0B1220" stroke="#38BDF8" stroke-width="2.5">
+    <circle cx="818" cy="148" r="4"/>
+    <circle cx="870" cy="124" r="4"/>
+    <circle cx="922" cy="134" r="4"/>
+    <circle cx="974" cy="98" r="4"/>
+    <circle cx="1026" cy="84" r="4"/>
+    <circle cx="1078" cy="56" r="5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Left Typography -->
+  <text x="64" y="68" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2">
+    JYXLABS  /  PORTFOLIO
+  </text>
+
+  <text x="64" y="124" fill="#F8FAFC" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">
+    Jatnika Tyaga Dharmawan
+  </text>
+
+  <text x="64" y="162" fill="#CBD5E1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="500">
+    Data Analytics  |  Business Intelligence
+  </text>
+
+  <text x="64" y="202" fill="#94A3B8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400">
+    B.Sc. Statistics, Universitas Diponegoro  ·  Semarang, Indonesia
+  </text>
+</svg>
