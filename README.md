@@ -32,8 +32,22 @@ Undergraduate Statistics student at **Universitas Diponegoro** (GPA 3.74/4.00) f
 
 ---
 
-### Tech Stack
+### Tech Stack & Tools
 
-- **Data Analysis & Programming:** `Python (Pandas, NumPy, Scikit-Learn)` `R` `Excel` `SQL (Basic)` `SPSS` `Minitab` `EViews`
-- **BI & Visualization:** `Microsoft Power BI (DAX, Star Schema)` `Apache ECharts` `React / TypeScript` `Figma` `Canva` `CapCut`
-- **Analytics Focus:** `Data Cleaning` `Exploratory Data Analysis (EDA)` `Data Visualization` `Predictive Modeling` `Statistical Analysis`
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,r,sklearn,react,ts,tailwind,figma,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Apache%20ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white" alt="Apache ECharts" />
+  <img src="https://img.shields.io/badge/SQL%20(Basic)-336791?style=for-the-badge&logoColor=white" alt="SQL Basic" />
+  <img src="https://img.shields.io/badge/SPSS-1E293B?style=for-the-badge" alt="SPSS" />
+  <img src="https://img.shields.io/badge/Minitab-1E293B?style=for-the-badge" alt="Minitab" />
+  <img src="https://img.shields.io/badge/EViews-1E293B?style=for-the-badge" alt="EViews" />
+
+</div>
